@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Awesome Employer Of Record (EOR) Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="160" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="160;130;160" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="170" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="170;200;170" dur="10s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Animated Background Flow Line -->
+  <path d="M 0 265 Q 300 225 600 265 T 1200 265" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.35" stroke-dasharray="10 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="2.5s" repeatCount="indefinite" />
+  </path>
+
+  <!-- Foreground Title & Subtitle (always on top) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="135" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Employer Of Record (EOR)
+    </text>
+    <text x="600" y="182" font-size="20" font-weight="400" fill="#cbd5e1">
+      Curated SaaS EOR Platforms &amp; Open-Source Global Payroll / HRIS Alternatives
+    </text>
+    <rect x="460" y="206" width="280" height="4" rx="2" fill="url(#accentGrad)">
+      <animate attributeName="width" values="240;320;240" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="x" values="480;440;480" dur="4s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
